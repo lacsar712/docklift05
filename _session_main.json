@@ -1,0 +1,12 @@
+﻿{
+    "tag":  "main",
+    "session_id":  "c59aab74-67c3-4aed-b772-4830312c21de",
+    "jsonl":  "C:\\Users\\lacsa\\.claude\\projects\\D--go-data-claude-run-bug680-docklift05-main\\c59aab74-67c3-4aed-b772-4830312c21de.jsonl",
+    "exit_code":  {
+                      "value":  0,
+                      "PSComputerName":  "localhost",
+                      "RunspaceId":  "0769aaa0-8c93-41ae-9a66-e8b4c4152a6b",
+                      "PSShowComputerName":  false
+                  },
+    "out":  "D:\\go-data-claude-run\\bug680-docklift05-main\\_claude_main.out.txt"
+}
